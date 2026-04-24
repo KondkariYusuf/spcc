@@ -1,0 +1,9 @@
+
+MACRO
+ADD1 X,Y
+A X,Y
+MEND
+
+START
+ADD1 A,B
+END
